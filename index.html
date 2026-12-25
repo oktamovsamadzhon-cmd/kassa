@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Касса</title>
+  <link rel="stylesheet" href="smd.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <div class="header-title">Касса</div>
+
+    <!-- Фильтр по дате -->
+    <div class="date-bar">
+      <label for="dateFilter" class="date-label">Дата:</label>
+      <select id="dateFilter" class="date-select" onchange="changeSelectedDate()">
+        <option value="all">Все даты</option>
+      </select>
+      <button type="button" class="today-btn" onclick="selectToday()">Сегодня</button>
+    </div>
+
+    <div class="input-section">
+      <input 
+        type="number" 
+        id="priceInput" 
+        class="price-input" 
+        placeholder="Введите сумму..." 
+        min="1"
+        inputmode="numeric"
+      >
+
+      <div class="type-buttons">
+        <button id="btnKaspi" class="type-btn active kaspi" onclick="selectType('kaspi')">
+          Kaspi
+        </button>
+        <button id="btnCash" class="type-btn" onclick="selectType('cash')">
+          Наличие
+        </button>
+      </div>
+
+      <button class="confirm-btn" onclick="addTransaction()">
+        Подтвердить
+      </button>
+    </div>
+
+    <div class="lists-grid">
+      <!-- Список Kaspi -->
+      <div class="list-card">
+        <div class="list-header kaspi-header">
+          <span>Kaspi</span>
+          <span id="kaspiCount" class="list-count">0</span>
+        </div>
+        <ul id="kaspiList" class="items-list">
+          <li class="empty-msg">Пока пусто</li>
+        </ul>
+        <div class="list-subtotal">
+          <span>Итого:</span>
+          <span id="kaspiTotal">0</span>
+        </div>
+      </div>
+
+      <!-- Список Наличие -->
+      <div class="list-card">
+        <div class="list-header cash-header">
+          <span>Наличие</span>
+          <span id="cashCount" class="list-count">0</span>
+        </div>
+        <ul id="cashList" class="items-list">
+          <li class="empty-msg">Пока пусто</li>
+        </ul>
+        <div class="list-subtotal">
+          <span>Итого:</span>
+          <span id="cashTotal">0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="total-section">
+      <div>
+        <div id="totalLabel" class="total-label">Общая сумма</div>
+        <div id="grandTotal" class="total-value">0</div>
+      </div>
+      <button class="clear-btn" onclick="clearAll()">Очистить</button>
+    </div>
+  </div>
+
+  <!-- Модальное окно подтверждения удаления -->
+  <div id="deleteModal" class="modal-overlay" onclick="handleOverlayClick(event)">
+    <div class="modal-box">
+      <div class="modal-title">Удалить эту сумму?</div>
+      <div id="modalAmountText" class="modal-amount"></div>
+      <div class="modal-actions">
+        <button class="modal-btn cancel-btn" onclick="closeDeleteModal()">Отмена</button>
+        <button id="confirmDeleteBtn" class="modal-btn danger-btn">Подтвердить</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="smd.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link rel="stylesheet" type="text/css" href="smd.css">
+</head>
+<body>
+	<div class="go">
+		<input id="text" type="" name="" placeholder="
+		Напиши задачу">
+		<button id="addbir">Дабавить 1</button>
+		<button id="addikki">Дабавить 2</button>
+	</div>
+	<div class="l">
+		<div id="list">
+		
+		</div>	
+		<div id="listt">
+		
+		</div>
+	</div>
+ -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<!-- <div id="sveto">
+	<div id="red"></div>
+	<div id="yellow"></div>
+	<div id="green"></div>
+</div>
+
+<div id="timer">0</div>
+
+<div class="sec">
+	<label>Қизил: <input type="number" id="tr" value="5" min="1"> </label>
+	<label>Сариқ: <input type="number" id="ty" value="2" min="1"> </label>
+	<label>Яшил: <input type="number" id="tg" value="5" min="1"> </label>
+</div>
+
+<div class="set">
+	<button id="btnr">stop</button>
+	<button id="btny">start</button>
+	<button id="btng">go</button>
+	<button id="auto">Авто</button>
+	<button id="stopAuto">Тўхтатиш</button>
+</div> -->
+
+
+
+
+
+
+
+
+
+
+
+	<!-- <div id="sveto">
+		<div id="red"></div>
+		<div id="yellow"></div>
+		<div id="green"></div>
+	</div>
+
+	<div class="set">
+		<button id="btnr">stop</button>
+		<button id="btny">start</button>
+		<button id="btng">go</button>
+	</div> -->
+
+
+
+
+
+
+
+
+
+
+
+	<!-- <div id="box">Hello World</div>
+
+
+	<button id="btny">Yashil</button>
+	<button id="btnq">Qizil</button>
+	<button id="btns">Sarik</button>
+ -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<script src="smd.js"></script>
+</body>
+</html>
